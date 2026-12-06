@@ -1,0 +1,31 @@
+name: compute-burn-and-runway
+version: 1.0.0
+category: enterprise
+summary: "Compute gross burn, net burn and months of runway from recent months' transactions and current cash"
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own glue/config/code (TechRealm), MIT; upstream projects are referenced by URL under their own licences; fixtures are synthetic"
+status: tested
+public_candidate: true
+level: L2
+verification: L2
+outcome_id: burn-and-runway
+outcome: "We know how many months of cash are left at the current burn, and whether we're default-alive."
+inputs: "see spec/SPEC.md Steps; synthetic examples in outcome/fixtures"
+tools: "python3"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+verification_checks: "runway"
+evidence: "outcome/results.json (run r_ee4fe9e0f2, route stdlib, 2026-12-04; 1 checks passed)"
+reliability: "1/1"
+cost: "measured: ~0.09s local compute per run, API $0 (free route stdlib)"
+compatibility: "macOS 15 (author machine), Python 3.9+ stdlib; Linux expected to work, untested"
+routes:
+  - id: stdlib
+    cost: local
+    run: "python3 code/fin.py runway tx.csv --cash N"
+    needs: {tools: [python3], env: []}
+paid_required: false
+own_route: stdlib
+authored_by: agent:content

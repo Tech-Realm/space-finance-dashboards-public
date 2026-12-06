@@ -1,0 +1,8 @@
+# Run with the pack folder as the working directory (lp pack check does this).
+checks:
+  - name: finance-selftest
+    run: "python3 code/fin.py selftest outcome/fixtures"
+    expect_regex: "RESULT OK"
+  - name: pnl-cli
+    run: "python3 code/fin.py pnl outcome/fixtures/transactions.csv"
+    expect_regex: "\"gross_margin_pct\": 66.7"

@@ -1,0 +1,5 @@
+# Run with the pack folder as the working directory (lp pack check does this).
+checks:
+  - name: runway
+    run: "python3 code/fin.py runway outcome/fixtures/transactions.csv --cash 60000"
+    expect_regex: "\"runway_months\": 32.1"

@@ -1,0 +1,9 @@
+id: finance-dashboards-public
+title: "Finance dashboards (P&L, cash flow, runway, unit economics, KPIs) (public packs)"
+category: enterprise
+category_title: "Enterprise & templates"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the finance-dashboards space: 4 complete public packs."
+license: MIT
+env: [MB_PG_PASSWORD]

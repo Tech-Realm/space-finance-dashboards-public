@@ -1,0 +1,16 @@
+date,amount,category,type
+2026-10-03,12000,subscriptions,revenue
+2026-10-05,-4000,hosting and fulfilment,cogs
+2026-10-10,-7000,salaries,opex
+2026-10-12,-2500,marketing,opex
+2026-11-02,13500,subscriptions,revenue
+2026-11-04,-4300,hosting and fulfilment,cogs
+2026-11-10,-7000,salaries,opex
+2026-11-15,-3000,marketing,opex
+2026-11-20,20000,seed note,financing
+2026-11-25,-1500,laptop,capex
+2026-12-02,14000,subscriptions,revenue
+2026-12-04,-4500,hosting and fulfilment,cogs
+2026-12-10,-7500,salaries,opex
+2026-12-14,-3200,marketing,opex
+2026-12-20,-600,sales tax,tax

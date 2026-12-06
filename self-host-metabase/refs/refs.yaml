@@ -1,0 +1,3 @@
+refs:
+  - {url: "https://www.metabase.com/docs/latest/installation-and-operation/running-metabase-on-docker", rights: "public docs, referenced"}
+  - {url: "https://github.com/metabase/metabase", rights: "upstream NOASSERTION, referenced not copied"}

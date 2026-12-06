@@ -1,0 +1,6 @@
+refs:
+  - {url: "https://docs.evidence.dev/", rights: "public docs, referenced"}
+  - {url: "https://superset.apache.org/docs/intro", rights: "public docs, referenced"}
+  - {url: "https://github.com/evidence-dev/evidence", rights: "upstream MIT, referenced not copied"}
+  - {url: "https://github.com/apache/superset", rights: "upstream Apache-2.0, referenced not copied"}
+  - {url: "https://github.com/grafana/grafana", rights: "upstream AGPL-3.0, referenced not copied"}

@@ -1,0 +1,1 @@
+{"price": 50, "variable_costs": {"courier": 12, "payment_fee": 3, "calls_sms": 2, "llm_agent": 3}, "cac": 100, "monthly_churn_pct": 20, "orders_per_month": 3}
